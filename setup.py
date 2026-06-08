@@ -1,7 +1,6 @@
 from setuptools import setup
 
-setup(
-    name="guided-diffusion",
-    py_modules=["guided_diffusion"],
-    install_requires=["blobfile>=1.0.5", "torch", "tqdm"],
-)
+
+if __name__ == "__main__":
+    # Keep setup.py for legacy editable installs; metadata is defined in pyproject.toml.
+    setup()
